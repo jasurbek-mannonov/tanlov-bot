@@ -195,7 +195,7 @@ def create_excel(users):
     total_cell.fill = PatternFill("solid", fgColor="1F4E79")
     total_cell.alignment = Alignment(horizontal="center")
 
-    path = "/tmp/ishtirokchilar.xlsx"
+    path = "ishtirokchilar.xlsx"
     wb.save(path)
     return path
 
